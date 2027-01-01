@@ -1,0 +1,13 @@
+{
+  "name": "lavachicken",
+  "version": "0.1.0",
+  "description": "Open-source Minecraft server launcher",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.1"
+  }
+}

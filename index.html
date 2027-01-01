@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'">
+<title>lavachicken</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; height: 100vh; display: flex; flex-direction: column; gap: 12px; padding: 16px;
+    box-sizing: border-box; background: #2b211b; color: #f3eadc; font: 14px "Segoe UI", sans-serif; }
+  h1 { margin: 0; font: 700 26px Bahnschrift, sans-serif; }
+  div { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  input, select, button { font: inherit; padding: 6px 10px; border-radius: 3px; border: 1px solid #6d5646; background: #3a2d24; color: inherit; }
+  button { cursor: pointer; } #start { background: #5f9b3c; color: #10200a; font-weight: 600; }
+  button:disabled { opacity: .45; cursor: default; }
+  pre { flex: 1; margin: 0; overflow: auto; background: #16100c; padding: 10px; white-space: pre-wrap; font: 12px Consolas, monospace; }
+  #cmd { flex: 1; }
+</style>
+<h1>lavachicken</h1>
+<div>
+  <select id="type"><option value="vanilla">Vanilla</option><option value="paper">Paper</option></select>
+  <select id="version"></select>
+  <label>RAM (GB) <input id="ram" type="number" min="1" max="32" value="2" style="width:60px"></label>
+</div>
+<div><label><input id="eula" type="checkbox"> I accept the Minecraft EULA (aka.ms/MinecraftEULA)</label></div>
+<div>
+  <button id="start">Start server</button>
+  <button id="stop" disabled>Stop server</button>
+  <button id="folder">Open server folder</button>
+</div>
+<pre id="console"></pre>
+<div><input id="cmd" placeholder="Type a server command, then press Enter" disabled></div>
+<script src="renderer.js"></script>
